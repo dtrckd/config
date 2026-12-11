@@ -1,0 +1,6 @@
+# Everyday document: serif, comfortable margins.
+defaults: base
+variables:
+  geometry: margin=3cm
+  fontsize: 10pt
+  fontfamily: XCharter

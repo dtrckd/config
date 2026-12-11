@@ -1,0 +1,17 @@
+# Shared settings for every PDF style; the other styles include this file.
+pdf-engine: pdflatex
+columns: 10                # forces every table to full page width
+variables:
+  papersize: a4
+  colorlinks: true
+  linkcolor: blue
+  urlcolor: blue
+  # lang: fr               # needs: apt install texlive-lang-french
+  header-includes:
+    - \renewcommand{\arraystretch}{1.3}   # more air in table rows
+    - \def\toprule{}                       # no line above table headers (\renewcommand breaks pdflatex here)
+    # - \setlength{\lightrulewidth}{0.03em} # thinner header line (default 0.05em)
+    - \usepackage{colortbl}                # provides \arrayrulecolor
+    - \let\oldmidrule\midrule
+    # grey line under table headers only (black!20 = 20% black); bottom line stays black
+    - \def\midrule{\arrayrulecolor{black!30}\oldmidrule\arrayrulecolor{black!60}}

@@ -1,0 +1,10 @@
+# Long document: table of contents, numbered sections, slightly airy lines.
+defaults: base
+toc: true
+number-sections: true
+variables:
+  geometry: margin=2.5cm
+  fontsize: 11pt
+  fontfamily: tgpagella
+  linestretch: 1.15
+  toc-title: Sommaire

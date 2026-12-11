@@ -1,0 +1,7 @@
+# Dense content (tables, lists, school reports): sans-serif, narrow margins.
+defaults: base
+variables:
+  geometry: margin=1.8cm
+  fontsize: 10pt
+  fontfamily: sourcesanspro
+  fontfamilyoptions: [default]

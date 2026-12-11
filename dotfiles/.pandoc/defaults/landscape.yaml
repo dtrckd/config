@@ -1,0 +1,4 @@
+# Wide tables: compact style in landscape.
+defaults: compact
+variables:
+  geometry: [landscape, margin=1.5cm]
