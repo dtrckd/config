@@ -242,10 +242,6 @@ alias vcal='vim -c "Calendar -view=month"' # get calendar
 alias vitodo='vim -p (command find -iname todo -type f)'
 alias bx="botx"
 
-function claude
-    CLAUDE_CODE_OAUTH_TOKEN="" command claude $argv
-end
-
 function pi
     if test (count $argv) -eq 0
         CLAUDE_CODE_OAUTH_TOKEN="" command pi --model anthropic/claude-opus-5-5:high
@@ -452,10 +448,11 @@ function gitk
     command gitk &
 end
 alias gitamend='git commit --amend'
-alias gitcommit='git commit'
 alias git-ls-tag="git tag -l --sort=-creatordate --format='%(creatordate:short): %(objectname:short) - %(refname:short)'"
 alias gtl='git-ls-tag'
 alias gm='git commit -m'
+alias gma="git commit -am"
+alias gall="git commit -a"
 alias gr='git remote -v'
 alias gb='git branch -v'
 alias gp='git push'
@@ -469,7 +466,6 @@ alias gll="git log --pretty='%C(blue)%h%Creset%C(auto)%d%Creset %s %Cgreen(%cr)%
 alias glt="git log --pretty='%C(blue)%h%Creset%C(auto)%d%Creset %s %Cgreen(%cd)%Creset %C(magenta)%an%Creset' --graph --date=format:'%d-%m-%Y' --abbrev-commit"
 alias gla="git log --format='%C(blue)%h%Creset%C(auto)%d%Creset %s %Cgreen(%cr)%Creset %C(magenta)%an%Creset' --graph --date=relative --abbrev-commit --all"
 alias gsl="git stash list"
-alias gall="git commit -a"
 
 function gpush
     set branch (git rev-parse --abbrev-ref HEAD)
